@@ -7,4 +7,7 @@ app.use(cors());
 app.use(express.json());
 app.use(routes)
 
-app.listen(3344, ()=> console.log('Servidor Ecofy ON na porta 3344'));
+const PORT = process.env.PORT || 3344;
+app.listen(PORT, () => {
+  console.log(`Servidor rodando na porta ${PORT}`);
+});
